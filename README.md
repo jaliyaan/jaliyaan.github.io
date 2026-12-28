@@ -1,6 +1,6 @@
 # Jaliyaan — Coming Soon
 
-The static, GitHub Pages-ready prelaunch site for Jaliyaan. Target launch: Q1 2027.
+The static, GitHub Pages-ready prelaunch site for Jaliyaan. Target launch: Diwali 2027.
 
 ## Publish with GitHub Pages
 
