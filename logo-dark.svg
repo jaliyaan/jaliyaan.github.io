@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1254 1254" role="img" aria-labelledby="title desc">
+  <title id="title">Jaliyaan — Jalaram Bapa lotus icon</title>
+  <desc id="desc">A minimal white portrait of Jalaram Bapa with a turban, tilak, mala and walking staff, against a symmetrical geometric lotus in dark mode.</desc>
+  <defs>
+    <clipPath id="central-petal"><path d="M627 108 C563 186 471 288 470 369 C469 448 545 502 627 532 C709 502 785 448 784 369 C783 288 691 186 627 108Z"/></clipPath>
+    <clipPath id="upper-petal"><path d="M243 290 C343 308 426 352 478 432 C536 521 590 645 627 790 C478 736 354 665 283 558 C215 461 232 385 243 290Z"/></clipPath>
+    <clipPath id="middle-petal"><path d="M75 534 C203 513 284 554 349 633 C415 710 470 812 524 912 C373 902 246 864 171 755 C124 686 101 599 75 534Z"/></clipPath>
+    <clipPath id="lower-petal"><path d="M63 858 C174 791 282 823 364 892 C426 942 492 1013 568 1106 C432 1103 299 1095 193 1014 C129 967 93 904 63 858Z"/></clipPath>
+    <g id="lotus-half">
+      <g clip-path="url(#upper-petal)">
+        <rect x="210" y="275" width="445" height="550" fill="#F4C875"/>
+        <path d="M243 290 341 445 209 445Z" fill="#F4AB63"/>
+        <path d="M341 445 407 321 478 445Z" fill="#E6B462"/>
+        <path d="M209 445H341L275 566Z" fill="#B87539"/>
+        <path d="M341 445 478 445 410 566Z" fill="#DC9850"/>
+        <path d="M341 445 275 566 410 566Z" fill="#F1A45A"/>
+        <path d="M275 566H410L344 683Z" fill="#E6B462"/>
+        <path d="M410 566H545L478 683Z" fill="#F1A45A"/>
+        <path d="M344 683H478L410 800Z" fill="#F4C875"/>
+        <path d="M478 683H613L545 800Z" fill="#D69A53"/>
+      </g>
+      <g clip-path="url(#middle-petal)">
+        <rect x="60" y="520" width="480" height="410" fill="#83B4D8"/>
+        <path d="M75 534 181 643 239 538Z" fill="#8ABBD7"/>
+        <path d="M75 534 181 643 116 759Z" fill="#8CBFA0"/>
+        <path d="M181 643 239 538 345 643Z" fill="#76A9C8"/>
+        <path d="M181 643H345L265 793Z" fill="#8CBFA0"/>
+        <path d="M181 643 116 759 265 793Z" fill="#526B7D"/>
+        <path d="M345 643 265 793 427 793Z" fill="#E5C77A"/>
+        <path d="M265 793H427L345 925Z" fill="#76A9C8"/>
+        <path d="M427 793 345 925H530Z" fill="#4D6473"/>
+      </g>
+      <g clip-path="url(#lower-petal)">
+        <rect x="50" y="800" width="530" height="320" fill="#83B4D8"/>
+        <path d="M63 858 158 965 236 823Z" fill="#8CBFA0"/>
+        <path d="M158 965 236 823 316 965Z" fill="#83B4D8"/>
+        <path d="M158 965H316L238 1106Z" fill="#526B7D"/>
+        <path d="M316 965H475L398 1106Z" fill="#4D6473"/>
+        <path d="M236 823 316 965 475 965Z" fill="#76A9C8"/>
+      </g>
+    </g>
+  </defs>
+
+  <g id="lotus">
+    <g clip-path="url(#central-petal)">
+      <rect x="460" y="100" width="334" height="440" fill="#E9A05B"/>
+      <path d="M627 108 527 234 727 234Z" fill="#E9A05B"/>
+      <path d="M527 234H727L627 353Z" fill="#E5C77A"/>
+      <path d="M527 234 460 353H627Z M727 234 794 353H627Z" fill="#E9A05B"/>
+      <path d="M460 353H627L543 499Z M794 353H627L711 499Z" fill="#C48647"/>
+    </g>
+    <use xlink:href="#lotus-half"/>
+    <use xlink:href="#lotus-half" transform="translate(1254 0) scale(-1 1)"/>
+  </g>
+  <g id="jalaram-bapa">
+    <!-- Robe, with its dark shoulder outline and smooth rounded base. -->
+    <path d="M298 1077 C305 945 401 841 548 780 L706 780 C853 841 949 945 956 1077 C872 1129 745 1150 627 1150 C509 1150 382 1129 298 1077Z" fill="#FFFFFF"/>
+    <path d="M298 1077 C305 945 401 841 548 780 L706 780 C853 841 949 945 956 1077" fill="none" stroke="#344454" stroke-width="10" stroke-linejoin="round"/>
+    <!-- White facial silhouette. -->
+    <path d="M547 782 C554 824 583 839 627 840 C671 839 700 824 707 782 L705 759H549Z" fill="#344454"/>
+    <path d="M627 551 C569 573 495 623 487 665 C477 698 490 718 523 718 C540 773 582 818 627 818 C672 818 714 773 731 718 C764 718 777 698 767 665 C759 623 685 573 627 551Z" fill="#FFFFFF"/>
+    <!-- Continuous turban silhouette with two sweeping interior fold lines. -->
+    <path d="M383 548 C395 467 450 414 520 407 C562 360 610 332 669 332 C735 332 774 363 785 400 C847 421 871 478 838 535 C859 566 857 607 833 632 C816 652 792 668 767 681 C779 646 730 595 627 559 C567 580 510 625 485 677 C448 669 421 650 400 627 C379 609 368 577 383 548Z" fill="#FFFFFF"/>
+    <path d="M407 634 C405 587 453 531 529 475 C627 409 730 379 781 400 M485 677 C488 635 552 582 627 559 C694 532 774 482 838 535 M627 559 C707 586 779 646 767 681" fill="none" stroke="#344454" stroke-width="11" stroke-linecap="round"/>
+    <path d="M627 599 C621 613 615 627 615 640 C615 652 621 657 627 657 C633 657 639 652 639 640 C639 627 633 613 627 599Z" fill="#E9A05B"/>
+    <!-- Mala and walking staff. -->
+    <g fill="#344454" id="mala">
+      <circle cx="532" cy="854" r="17"/><circle cx="546" cy="899" r="17"/><circle cx="579" cy="937" r="17"/><circle cx="627" cy="955" r="17"/><circle cx="675" cy="937" r="17"/><circle cx="708" cy="899" r="17"/><circle cx="722" cy="854" r="17"/>
+    </g>
+    <g fill="#E9A05B" id="staff"><rect x="785" y="726" width="30" height="380" rx="15"/><circle cx="800" cy="731" r="33"/></g>
+  </g>
+</svg>
