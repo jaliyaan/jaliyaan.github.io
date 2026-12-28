@@ -4,19 +4,13 @@ The static, GitHub Pages-ready prelaunch site for Jaliyaan. Target launch: Q1 20
 
 ## Publish with GitHub Pages
 
-1. Create a GitHub repository named `jaliyaan` (or use an existing repository dedicated to the site). A public repository works with GitHub Free. Review the contents before publishing: GitHub Pages normally serves a public website.
-2. Extract this archive and upload its **contents** to the root of the repository's `main` branch, including the hidden `.nojekyll` file. If using an existing repository, preserve unrelated files and avoid overwriting its current site without reviewing the changes.
-3. Open repository **Settings → Pages**. Under Build and deployment, choose **Deploy from a branch**, then select `main` and `/(root)`; save.
-4. Check the deployment in the repository's **Actions** tab. After it succeeds, open the URL displayed under Settings → Pages (typically `https://<username>.github.io/jaliyaan/`).
-5. Optional: configure a custom domain under Settings → Pages and update your domain's DNS records following the official GitHub guide. This archive intentionally contains no CNAME because the production domain has not been specified.
+Every push to `master` runs [Publish site to GitHub Pages](.github/workflows/pages.yml) and deploys the site to https://www.jaliyaan.com/. You can also run the workflow manually from the Actions tab.
 
-The page is plain HTML, CSS and JavaScript. No npm commands, server, secrets, API keys or custom build workflow are required. The relative asset URLs work on project-site subpaths as well as domain roots.
-
-Official documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+In Settings → Pages, keep the publishing source set to **GitHub Actions** and the custom domain set to `www.jaliyaan.com`. The workflow copies static files into `_site` without a build step. Add any new public assets to the copy command in the workflow.
 
 ## Local preview
 
-In the extracted folder, run:
+In the repository root, run:
 
 ```bash
 python3 -m http.server 8000
@@ -29,7 +23,7 @@ Open http://localhost:8000/. Test the theme control, the App preview navigation 
 - `index.html`: coming-soon page, theme toggle, share action, overview and launch messaging.
 - `logo-light.svg` and `logo-dark.svg`: theme-specific lotus emblems, with a white portrait of Jalaram Bapa in both.
 - `app-preview.js` and `app-preview.css`: isolated, reusable six-screen mockup gallery.
-- `.nojekyll`: prevents unnecessary Jekyll processing.
+- `CNAME`: records the custom domain configured in Pages settings.
 - `README.md`: these publishing instructions.
 
 ## Reusing the gallery on the full landing page
