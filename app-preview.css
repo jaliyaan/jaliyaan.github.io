@@ -24,3 +24,11 @@ figcaption span{display:block;font-weight:400;color:var(--muted);font-size:14px;
 :host-context(html[data-theme="dark"]) img[src="logo-light.svg"]{content:url('logo-dark.svg');background:#202d3a}
 @media(max-width:900px){.gallery-head{display:block}.controls{margin-top:18px}.gallery-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:5px 3px 15px;gap:20px;scrollbar-color:var(--line) transparent}.gallery-grid figure{flex:0 0 300px;scroll-snap-align:start}.gallery-stage{padding:20px 16px 12px}}
 @media(max-width:480px){.gallery-stage{padding:14px 10px 12px;border-radius:20px}.gallery-grid figure{flex-basis:min(300px,95%)}.phone{height:660px;border-radius:32px}.controls button{padding:10px 12px;white-space:normal}.gallery-note{margin-top:10px}}
+.event-card.item{padding:8px;margin:8px 0;border:1px solid var(--border)}
+.event-card small{display:block}
+.event-photo{flex:0 0 54px;aspect-ratio:1;border-radius:9px;background:url(event-photos.jpg) 0 0/200% 200%}
+.event-photo.prasad{background-position:100% 0}
+.event-photo.bhajan{background-position:0 100%}
+.event-photo.seva{background-position:100% 100%}
+.home-event .event-photo{flex-basis:46px}
+.home-event.item{padding:6px;margin:6px 0}
